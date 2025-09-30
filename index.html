@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Создание продающих лендингов | Профессиональные лендинги для вашего бизнеса</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Первый экран -->
+    <section class="hero-section">
+        <div class="container">
+            <header class="header">
+                <div class="container">
+                    <div class="logo">
+                        <h2>LandingPro</h2>
+                    </div>
+                    <nav class="nav">
+                        <a href="#advantages" class="nav-link">Преимущества</a>
+                        <a href="#portfolio" class="nav-link">Портфолио</a>
+                        <a href="#contact" class="nav-link">Контакты</a>
+                    </nav>
+                    <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">☰</button>
+                </div>
+                <nav class="mobile-nav" id="mobileNav">
+                    <a href="#advantages" class="nav-link" onclick="toggleMobileMenu()">Преимущества</a>
+                    <a href="#portfolio" class="nav-link" onclick="toggleMobileMenu()">Портфолио</a>
+                    <a href="#contact" class="nav-link" onclick="toggleMobileMenu()">Контакты</a>
+                </nav>
+            </header>
+            
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Создаем продающие лендинги, которые <span class="highlight">конвертируют</span> посетителей в клиентов
+                    </h1>
+                    <p class="hero-subtitle">
+                        Профессиональные лендинги для малого бизнеса. Увеличиваем конверсию на 200-300% за счет психологии продаж и современных технологий.
+                    </p>
+                    <div class="hero-cta">
+                        <button class="cta-button primary" onclick="scrollToForm()">
+                            Получить лендинг за 7 дней
+                        </button>
+                        <p class="cta-note">Бесплатная консультация и расчет стоимости</p>
+                    </div>
+                </div>
+                
+                <div class="hero-form">
+                    <div class="form-container">
+                        <h3>Получите коммерческое предложение</h3>
+                        <form id="heroForm" class="contact-form">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" placeholder="Ваше имя" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" id="phone" name="phone" placeholder="Телефон" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder="Email" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" name="message" placeholder="Опишите ваш бизнес" rows="3"></textarea>
+                            </div>
+                            <button type="submit" class="submit-button">
+                                Получить предложение
+                            </button>
+                            <p class="form-note">Нажимая кнопку, вы соглашаетесь с обработкой персональных данных</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Второй экран -->
+    <section class="advantages-section" id="advantages">
+        <div class="container">
+            <h2 class="section-title">Почему выбирают нас</h2>
+            
+            <div class="advantages-grid">
+                <div class="advantage-card">
+                    <div class="advantage-icon">🚀</div>
+                    <h3>Быстрый результат</h3>
+                    <p>Готовый лендинг за 7 дней. Никаких задержек и переносов сроков.</p>
+                </div>
+                
+                <div class="advantage-card">
+                    <div class="advantage-icon">💰</div>
+                    <h3>Окупаемость 300%</h3>
+                    <p>Средняя окупаемость лендинга составляет 300% в первый месяц работы.</p>
+                </div>
+                
+                <div class="advantage-card">
+                    <div class="advantage-icon">📱</div>
+                    <h3>Адаптивный дизайн</h3>
+                    <p>Лендинг отлично работает на всех устройствах: компьютере, планшете, телефоне.</p>
+                </div>
+                
+                <div class="advantage-card">
+                    <div class="advantage-icon">🎯</div>
+                    <h3>Психология продаж</h3>
+                    <p>Используем проверенные техники убеждения для максимальной конверсии.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Портфолио -->
+    <section class="portfolio-section" id="portfolio">
+        <div class="container">
+            <h2 class="section-title">Примеры наших работ</h2>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <div class="mockup">Лендинг для стоматологии</div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Стоматологическая клиника</h3>
+                        <p>Конверсия: 12% → 28%</p>
+                        <p>Увеличение заявок в 2.3 раза</p>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <div class="mockup">Лендинг для автосервиса</div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Автосервис "Мотор"</h3>
+                        <p>Конверсия: 8% → 22%</p>
+                        <p>Увеличение заявок в 2.7 раза</p>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <div class="mockup">Лендинг для фитнес-клуба</div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Фитнес-клуб "Сила"</h3>
+                        <p>Конверсия: 6% → 18%</p>
+                        <p>Увеличение заявок в 3 раза</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Повторный CTA -->
+    <section class="cta-section" id="contact">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Готовы увеличить продажи?</h2>
+                <p>Получите профессиональный лендинг, который будет приносить вам клиентов каждый день</p>
+                <button class="cta-button primary large" onclick="scrollToForm()">
+                    Заказать лендинг сейчас
+                </button>
+                <div class="cta-features">
+                    <div class="feature">✓ Готов за 7 дней</div>
+                    <div class="feature">✓ Гарантия результата</div>
+                    <div class="feature">✓ Техподдержка 30 дней</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>LandingPro</h3>
+                    <p>Создаем продающие лендинги для малого бизнеса</p>
+                </div>
+                <div class="footer-contact">
+                    <p>📞 +7 (999) 123-45-67</p>
+                    <p>✉️ info@landingpro.ru</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
